@@ -32,7 +32,7 @@
     <img src="./assets/capa-toinho2.webp" alt="Toinho Redes" width="49%" />
   </a>
   &nbsp;
-  <a href="https://dralaura.netlify.app/" target="_blank">
+  <a href="https://lauralaytynher.netlify.app/" target="_blank">
     <img src="./assets/capa-laura.webp" alt="Dra. Laura Laytynher" width="49%" />
   </a>
 </p>
