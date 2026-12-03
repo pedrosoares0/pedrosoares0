@@ -18,6 +18,16 @@
 <br />
 
 <p align="center">
+  <a href="https://geosolarpt.netlify.app/" target="_blank">
+    <img src="./assets/capa-geosolar.webp" alt="GeoSolar — Energias Renováveis e Climatização" width="49%" />
+  </a>
+  &nbsp;
+  <a href="https://marme.netlify.app/" target="_blank">
+    <img src="./assets/capa-marme.webp" alt="Marme. — Clínica de Medicina Estética" width="49%" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://ileapp.netlify.app/" target="_blank">
     <img src="./assets/capa-ile.webp" alt="ilê — Gestão Litúrgica e Comunitária" width="49%" />
   </a>
@@ -51,6 +61,8 @@
 
 ###### PROJETOS SELECIONADOS
 
+- [**GeoSolar**](https://geosolarpt.netlify.app/) — Aplicação web desenvolvida em React 19, TypeScript e Tailwind CSS para soluções de energia solar e climatização, com simulador interativo de economia, animações em Motion e smooth scroll (Lenis). &nbsp; <sub><a href="https://geosolarpt.netlify.app/">Live ↗</a> · <a href="https://github.com/pedrosoares0/solar">Repositório</a></sub>
+- [**Marme.**](https://marme.netlify.app/) — Site institucional de clínica de medicina estética desenvolvido em React, Tailwind CSS e GSAP, com direção de arte editorial, smooth scroll (Lenis) e foco em conversão e posicionamento de marca. &nbsp; <sub><a href="https://marme.netlify.app/">Live ↗</a> · <a href="https://github.com/pedrosoares0/marme">Repositório</a></sub>
 - [**ilê**](https://ileapp.netlify.app/) — Plataforma web desenvolvida em React, TypeScript e Tailwind CSS para gestão financeira, calendário litúrgico e acervo comunitário. &nbsp; <sub><a href="https://ileapp.netlify.app/">Live ↗</a> · <a href="https://github.com/pedrosoares0/ile-webapp">Repositório</a></sub>
 - [**Bruska Pizza Club**](https://bruska.netlify.app/) — Aplicação web construída em React 19, Tailwind CSS e GSAP, com microinterações, smooth scroll (Lenis) e foco em experiência do usuário. &nbsp; <sub><a href="https://bruska.netlify.app/">Live ↗</a></sub>
 - [**Toinho Redes**](https://toinho.netlify.app/) — Landing page desenvolvida em React, TypeScript e Tailwind CSS, com animações GSAP e arquitetura otimizada para SEO local e captação mobile. &nbsp; <sub><a href="https://toinho.netlify.app/">Live ↗</a> · <a href="https://github.com/pedrosoares0/toinho-redes-landing">Repositório</a></sub>
