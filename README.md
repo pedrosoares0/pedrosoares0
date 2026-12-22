@@ -57,6 +57,16 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://portaltce.netlify.app/" target="_blank">
+    <img src="./assets/capa-portal.webp" alt="Portal TCE" width="49%" />
+  </a>
+  &nbsp;
+  <a href="https://cerineu.netlify.app/" target="_blank">
+    <img src="./assets/capa-cerineu.webp" alt="Cerineu" width="49%" />
+  </a>
+</p>
+
 <br />
 
 ###### PROJETOS SELECIONADOS
@@ -69,6 +79,8 @@
 - [**Dra. Laura Laytynher**](https://dralaura.netlify.app/) — Portfólio clínico desenvolvido em React, TypeScript e Tailwind CSS, estruturado para autoridade profissional, performance e conversão de pacientes. &nbsp; <sub><a href="https://dralaura.netlify.app/">Live ↗</a> · <a href="https://github.com/pedrosoares0/dra.laura">Repositório</a></sub>
 - [**Veredito**](https://overedito.netlify.app/) — Aplicação de curadoria e avaliação de livros construída com React 19, TypeScript e Supabase, com cálculo personalizado de afinidade e persistência na nuvem. &nbsp; <sub><a href="https://overedito.netlify.app/">Live ↗</a> · <a href="https://github.com/pedrosoares0/livros">Repositório</a></sub>
 - [**Primus**](https://oprimus.netlify.app/) — SaaS hospitalar em Next.js, TypeScript e Supabase para prontidão de centros cirúrgicos, gestão de não conformidades e checklists em tempo real. &nbsp; <sub><a href="https://oprimus.netlify.app/">Live ↗</a></sub>
+- [**Portal TCE**](https://portaltce.netlify.app/) — Projeto web desenvolvido para apresentação e organização de informações institucionais. &nbsp; <sub><a href="https://portaltce.netlify.app/">Live ↗</a></sub>
+- [**Cerineu**](https://cerineu.netlify.app/) — Projeto web desenvolvido para apresentação de serviços e fortalecimento da presença digital da marca. &nbsp; <sub><a href="https://cerineu.netlify.app/">Live ↗</a></sub>
 
 <br />
 
