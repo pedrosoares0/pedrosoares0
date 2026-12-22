@@ -18,28 +18,28 @@
 <br />
 
 <p align="center">
+  <a href="https://marme.netlify.app/" target="_blank">
+    <img src="./assets/capa-marme.webp" alt="Marme. — Clínica de Medicina Estética" width="49%" />
+  </a>
+  &nbsp;
+  <a href="https://ileapp.netlify.app/" target="_blank">
+    <img src="./assets/capa-ile.webp" alt="ilê — Gestão Litúrgica e Comunitária" width="49%" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://geosolarpt.netlify.app/" target="_blank">
     <img src="./assets/capa-geosolar.webp" alt="GeoSolar — Energias Renováveis e Climatização" width="49%" />
   </a>
   &nbsp;
-  <a href="https://marme.netlify.app/" target="_blank">
-    <img src="./assets/capa-marme.webp" alt="Marme. — Clínica de Medicina Estética" width="49%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://ileapp.netlify.app/" target="_blank">
-    <img src="./assets/capa-ile.webp" alt="ilê — Gestão Litúrgica e Comunitária" width="49%" />
-  </a>
-  &nbsp;
-  <a href="https://bruska.netlify.app/" target="_blank">
-    <img src="./assets/capa-bruska.webp" alt="Bruska Pizza Club" width="49%" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://toinho.netlify.app/" target="_blank">
     <img src="./assets/capa-toinho2.webp" alt="Toinho Redes" width="49%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://cerineu.netlify.app/" target="_blank">
+    <img src="./assets/capa-cerineu.webp" alt="Cerineu" width="49%" />
   </a>
   &nbsp;
   <a href="https://lauralaytynher.netlify.app/" target="_blank">
@@ -48,22 +48,22 @@
 </p>
 
 <p align="center">
-  <a href="https://overedito.netlify.app/" target="_blank">
-    <img src="./assets/capa-veredito.webp" alt="Veredito — Curador de Livros" width="49%" />
-  </a>
-  &nbsp;
-  <a href="https://oprimus.netlify.app/" target="_blank">
-    <img src="./assets/capa-primus.webp" alt="Primus — Prontidão Operacional Hospitalar" width="49%" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://portaltce.netlify.app/" target="_blank">
     <img src="./assets/capa-portal.webp" alt="Portal TCE" width="49%" />
   </a>
   &nbsp;
-  <a href="https://cerineu.netlify.app/" target="_blank">
-    <img src="./assets/capa-cerineu.webp" alt="Cerineu" width="49%" />
+  <a href="https://overedito.netlify.app/" target="_blank">
+    <img src="./assets/capa-veredito.webp" alt="Veredito — Curador de Livros" width="49%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://bruska.netlify.app/" target="_blank">
+    <img src="./assets/capa-bruska.webp" alt="Bruska Pizza Club" width="49%" />
+  </a>
+  &nbsp;
+  <a href="https://oprimus.netlify.app/" target="_blank">
+    <img src="./assets/capa-primus.webp" alt="Primus — Prontidão Operacional Hospitalar" width="49%" />
   </a>
 </p>
 
